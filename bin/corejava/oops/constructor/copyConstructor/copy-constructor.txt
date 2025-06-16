@@ -1,0 +1,12 @@
+Copy Constructor
+~~~~~~~~~~~~~~~~~~~~
+
+Copy Constructor is a constructor that creates an object using another object 
+of the same Java class.
+
+This is helpful when we want to copy a complex object that has several fields.
+
+Or when we want to make a deep copy of an existing object.
+
+Using copy constructor we can create a new object with 
+same values from existing object 

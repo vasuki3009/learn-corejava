@@ -1,0 +1,7 @@
+Ternary Operator
+~~~~~~~~~~~~~~~~~~
+
+Using ternary operator we can return any type of value.
+
+SYNTAX:
+(condition) ? trueValue : falseValue;

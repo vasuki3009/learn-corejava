@@ -1,0 +1,16 @@
+Variable
+~~~~~~~~~
+
+Variable is used to store values.
+
+container to store values
+
+create once and use it many times.
+
+we have to specify datatype of variable before giving name
+
+datatype String => set of characters => value enclosed inside double quotes
+datatype int => numbers
+
+SYNTAX:
+datatype variableName = value;

@@ -1,0 +1,28 @@
+Switch Statements
+~~~~~~~~~~~~~~~~~~~~~~~
+
+Switch statements are control flow structures
+
+Switch is used to execute one statement from 
+multiple conditions
+
+Switch is an alternative to an if-else-if statement
+
+SYNTAX:
+~~~~~~~~~
+
+switch(expression) {
+	
+	case value1 :
+		// statements
+		break; // break is optional
+	
+	case value2 :
+		// statements
+		break; // break is optional
+	
+	....
+	
+	default :
+		// default statement
+}

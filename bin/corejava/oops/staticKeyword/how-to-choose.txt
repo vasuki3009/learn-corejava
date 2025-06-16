@@ -1,0 +1,16 @@
+STATIC							|			NON-STATIC
+~~~~~~~~~~~~~~					|			~~~~~~~~~~~~
+	
+static keyword								Absence of static keyword
+
+State less Object							State full Object
+
+Generic Information							Specific Information
+
+One space allocated in memory				Separate memory allocated for different objects 
+
+Example										Example
+SQLConnection								Person
+SQLConnection.url							Person p1 -> p1.name -> john
+SQLConnection.username						Person p2 -> p2.name -> jim
+SQLConnection.password											

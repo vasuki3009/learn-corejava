@@ -1,0 +1,7 @@
+Break Keyword
+~~~~~~~~~~~~~~~
+
+Usage:
+
+1. The break keyword can be used to jump out of a loop.
+2. The break keyword can be used to exit the switch

@@ -1,0 +1,4 @@
+Constants
+~~~~~~~~~~~~~~~~~
+
+Interface contains static constants

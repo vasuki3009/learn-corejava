@@ -1,0 +1,14 @@
+TRY-CATCH-FINALLY
+~~~~~~~~~~~~~~~~~~~~~~
+
+FINALLY
+The finally statement lets you execute code, after try... catch,
+regardless of the result
+
+finally is optional
+ 
+SYNTAX:
+~~~~~~~~~~
+try {}
+catch() {}
+finally{}

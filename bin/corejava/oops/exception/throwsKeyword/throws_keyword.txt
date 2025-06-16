@@ -1,0 +1,7 @@
+Throws Keyword
+
+~~~~~~~~~~~~~~~~~~~~~~~~
+
+We can handle exception by using throws keyword in method declaration.
+
+

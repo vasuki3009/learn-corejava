@@ -1,0 +1,71 @@
+Here's a timeline of the major Java versions and their release years, outlining key updates that shaped the Java programming language:
+
+1. Java 1.0 (January 1996)
+Key Feature: The first stable release of Java, which introduced the core platform. 
+Key features included platform independence via the Java Virtual Machine (JVM), 
+automatic memory management (garbage collection), and the "write once, 
+run anywhere" philosophy.
+
+2. Java 1.1 (February 1997)
+Key Features: Added inner classes, JavaBeans, JDBC (Java Database Connectivity), 
+and RMI (Remote Method Invocation). Major changes to the AWT event model were also made.
+
+3. Java 2 / J2SE 1.2 (December 1998)
+Key Features: Marked the start of Java 2, which introduced the Swing graphical API for richer user interfaces, Collections framework, and the foundation for Java’s security model.
+
+4. Java 2 / J2SE 1.3 (May 2000)
+Key Features: Performance improvements, introduction of JavaSound, and RMI-IIOP (integrating RMI with CORBA).
+
+5. Java 2 / J2SE 1.4 (February 2002)
+Key Features: Added assertions, regular expressions (java.util.regex), and exception chaining. Also included the NIO (New I/O) for better input/output processing.
+
+6. Java 5 (J2SE 5.0) (September 2004)
+Key Features: Renamed to Java 5 to reflect major language improvements like generics, annotations, enumerated types, the for-each loop, autoboxing, and the introduction of the concurrency API.
+
+7. Java 6 (December 2006)
+Key Features: Performance improvements, scripting support (via the inclusion of the Java Compiler API), JDBC 4.0, and enhanced Web Services support.
+
+8. Java 7 (July 2011)
+Key Features: Featured try-with-resources for automatic resource management, switch statements with Strings, the diamond operator, and improvements to the JVM with the Fork/Join framework for parallelism.
+
+9. Java 8 (March 2014)
+Key Features: A major release that introduced Lambda Expressions, the Stream API, Date and Time API (java.time package), and Default Methods in interfaces. Marked a significant shift towards functional programming.
+
+10. Java 9 (September 2017)
+Key Features: Introduced the Java Platform Module System (Project Jigsaw), allowing modular development. Other notable additions were JShell (a REPL for Java), and improvements to the Stream API and HTTP/2 support.
+
+11. Java 10 (March 2018)
+Key Features: Local-variable type inference with var, garbage collection improvements, and some performance enhancements.
+
+12. Java 11 (September 2018)
+Key Features: Long-Term Support (LTS) release. Added new var enhancements, HTTP Client API became standard, removed JavaFX from the JDK, and introduced the ability to run single-file source code programs.
+
+13. Java 12 (March 2019)
+Key Features: Introduced switch expressions (in preview), improvements to G1 garbage collector, and various performance enhancements.
+
+14. Java 13 (September 2019)
+Key Features: Text Blocks (in preview), enhancements to switch expressions, and more JVM optimizations.
+
+15. Java 14 (March 2020)
+Key Features: Finalized switch expressions, added pattern matching for instanceof (in preview), and the Foreign-Memory Access API (in incubation).
+
+16. Java 15 (September 2020)
+Key Features: Sealed classes (preview), hidden classes for advanced frameworks, and finalized Text Blocks.
+
+17. Java 16 (March 2021)
+Key Features: Added records (to simplify data carrier classes), sealed classes (to control which classes can extend them), and further garbage collection improvements.
+
+18. Java 17 (September 2021)
+Key Features: Another Long-Term Support (LTS) release. Included pattern matching for switch (preview), sealed classes, and removal of the Applet API. Java 17 is set to have support until 2029.
+
+19. Java 18 (March 2022)
+Key Features: Added UTF-8 as the default character set, simple web server, and enhancements to pattern matching for switch.
+
+20. Java 19 (September 2022)
+Key Features: Virtual threads (preview), structured concurrency (incubator), and more enhancements to pattern matching for switch.
+
+21. Java 20 (March 2023)
+Key Features: Further refinement of virtual threads, improvements to foreign function and memory API, as well as enhancements in garbage collection and performance.
+
+22. Java 21 (September 2023)
+Key Features: Long-Term Support (LTS) release. Finalized virtual threads and introduced more mature structured concurrency and foreign function support.

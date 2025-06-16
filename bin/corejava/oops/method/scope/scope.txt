@@ -1,0 +1,21 @@
+Scope
+~~~~~~~~~~~~
+
+Class Level Scope	-- Global
+~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Fields / Variables declared directly between the class opening curly and class ending
+curly braces are available anywhere in the class.
+
+Method Scope	-- Local
+~~~~~~~~~~~~~~~~~~~~~
+Variables declared directly inside a method are available anywhere in the method 
+following the line of code in which they are created.
+
+Code Block == {}
+~~~~~~~~~~~~~~~~~~~
+A block of code refers to all of the code between open and close curly braces.
+
+Block Scope 
+~~~~~~~~~~~~~~~~~~~~~~~~~
+Variables declared inside block of code are only accessible by the code between
+ the curly braces, which follows the line in which the variable was declared.

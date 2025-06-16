@@ -1,0 +1,11 @@
+OOPS
+~~~~~
+Object Oriented Programming
+
+
+Pillars of Object Oriented Programming
+1. Inheritance
+2. Abstraction
+3. Encapsulation
+4. Polymorphism
+

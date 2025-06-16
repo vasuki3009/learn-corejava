@@ -1,0 +1,9 @@
+Record
+~~~~~~~~~~~~
+
+Record was released in JDK 16
+
+Record eliminate verbosity in creating Java Beans.
+
+Public accessor methods, constructor, equals, hashcode, 
+toString methods are automatically created in Record. 

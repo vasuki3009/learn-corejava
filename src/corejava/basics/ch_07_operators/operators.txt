@@ -1,0 +1,14 @@
+Operators
+~~~~~~~~~~~
+
+Operators are used to perform operations on variables and values.
+Operators are used to perform operations on operands.
+
+Types of Operators
+~~~~~~~~~~~~~~~~~~~
+Arithmetic Operators
+Assignment Operators
+Comparison Operators
+Logical Operators
+Ternary Operators
+Bitwise Operators

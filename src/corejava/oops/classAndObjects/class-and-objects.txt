@@ -1,0 +1,52 @@
+Class and Objects
+~~~~~~~~~~~~~~~~~~~~
+
+Class
+~~~~~~~~~~~~
+
+Class is a user defined data type.
+Class is a blueprint of object.
+Class is a template for an object.
+Class is used to create a new data type.
+ 
+Object
+~~~~~~~~~~
+Object is an instance of Class.
+
+Object === Instance
+Object === Reference Variable
+ 
+POJO Class - Plain Old Java Object Class
+ 
+Instance Variables
+~~~~~~~~~~~~~~~~~~~~
+The data or variables defined within a class are called instance variables.
+Instance Variables belongs to object
+ 
+SYNTAX:
+~~~~~~~~~~~~
+Datatype referenceVariable = new Datatype();
+Type variable = new Type();
+Class object = new Class();
+
+object.fields;
+object.methods();
+ 
+new operator
+~~~~~~~~~~~~~~~
+new operator dynamically allocates memory for an object.
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Box mybox = new Box();
+-- This statement combines two steps as described below:
+
+Box mybox; // declare reference to object
+-- This line declares mybox as reference to an object of type Box.
+-- At this point mybox does not yet refer to actual object.
+
+
+mybox = new Box(); // allocate a Box object
+-- This line allocates an object and assigns a reference to it to mybox.
+-- After this line executes, we can use mybox as if it were a Box object.
+-- But in reality, mybox simply holds, in essence, the memory address of the actual Box object.

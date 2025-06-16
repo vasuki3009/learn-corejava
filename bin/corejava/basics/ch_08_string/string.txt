@@ -1,0 +1,26 @@
+String
+~~~~~~~~~
+
+String stores set of characters.
+String is immutable.
+Strings are constant.
+Their values cannot be changed after they are created.
+ 
+Every character is stored in 16bits.
+
+In String it is stored as array of characters
+
+String subject = "java";
+index		character
+------------------------
+ 0				j
+ 1				a
+ 2				v
+ 3				a
+
+String Concatenation
+Joining or combining characters / string is referred as Concatenation
+
+Ways to do String Concatenation
+1. By using plus symbol ("+") for concatenation
+2. By using concat() method for concatenation  

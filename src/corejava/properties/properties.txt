@@ -1,0 +1,15 @@
+Properties
+~~~~~~~~~~~~~~~~~
+
+Most Java application need to use properties at some point, 
+generally to store simple parameters as key-value pairs, 
+outside of compiled code.
+
+Java has first class support for properties – 
+we have to import java.util.Properties – 
+a utility class designed for handling this type of configuration files.
+
+properties files are recommended to use ".properties", the file extension
+
+For writing comments in properties file
+we have to use "#" symbol before comments

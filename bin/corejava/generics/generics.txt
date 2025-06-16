@@ -1,0 +1,21 @@
+Generics
+~~~~~~~~~~~
+
+Generics is the ability to create classes or methods
+that can work with different types.
+
+Generics means parameterized types.
+
+Types of Generics
+1. Generic Class
+2. Generic Method
+
+Why Generics ?
+~~~~~~~~~~~~~~
+Ans 1: Generics provide a way to create reusable code components.
+
+Ans 2: To improve type safety and readability.
+The Object class is the superclass of all other classes,
+and Object reference can refer to any object
+These features lack type safety.
+Generics add that type of safety feature.
